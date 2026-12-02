@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fbf8f1;
+    color: #29352c;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #fbf8f1;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #e8e2d7;
+}
+
+header h2 {
+    font-family: 'Playfair Display', serif;
+    color: #53664f;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #29352c;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #c58f87;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 70px 8%;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #6e756b;
+    margin-bottom: 25px;
+}
+
+.hero img {
+    width: 45%;
+    border-radius: 25px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #53664f;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #29352c;
+}
+
+.favorites, .visit, .values, .price-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.favorites h2, .visit h2,
+.values h2, .price-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.cards, .menu-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    padding: 18px;
+    border-radius: 18px;
+    width: 280px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    margin: 12px 0 5px;
+}
+
+.card p {
+    color: #6e756b;
+}
+
+.visit {
+    background-color: #e9eee4;
+}
+
+.page-title {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.page-title h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+}
+
+.page-title p {
+    color: #6e756b;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 8%;
+}
+
+.about-content img {
+    width: 45%;
+    border-radius: 20px;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    margin: 15px 0;
+}
+
+.about-content p {
+    color: #6e756b;
+}
+
+.values ul {
+    display: inline-block;
+    text-align: left;
+    color: #6e756b;
+}
+
+.price-section table {
+    width: 100%;
+    max-width: 750px;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #e8e2d7;
+}
+
+th {
+    background-color: #53664f;
+    color: white;
+}
+
+.contact-section {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px 8%;
+}
+
+.contact-section > div,
+form {
+    flex: 1;
+}
+
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+}
+
+form label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d8d7cc;
+    border-radius: 8px;
+    font: inherit;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #7d9075;
+}
+
+form button {
+    margin-top: 18px;
+}
+
+footer {
+    background-color: #29352c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer a {
+    color: white;
+}
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero, .about-content,
+    .contact-section {
+        flex-direction: column;
+    }
+
+    .hero img, .about-content img {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 35px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .price-section {
+        overflow-x: auto;
+    }
+}
